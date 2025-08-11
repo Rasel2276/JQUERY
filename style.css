@@ -1,0 +1,24 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    display: flex;
+    margin-left: 20px;
+    margin-top: 50px;
+}
+
+#test1{
+    width: 200px;
+    height: 100px;
+    background-color: aquamarine;
+    padding: 5px 10px 30px 10px;
+    margin-left: 20px;
+}
+#test2{
+    width: 200px;
+    height: 100px;
+    background-color: rgb(19, 116, 84);
+    padding: 5px 10px 30px 10px;
+    color: white;
+    margin-left: 20px;
+}

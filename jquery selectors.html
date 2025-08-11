@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box{
+            border: 1px solid black;
+            width: 200px;
+        }
+    </style>
+</head>
+<body>
+    <div id="box">
+        <h2>Text Box</h2>
+        <p>Lorem ipsum dolor sit amet.</p>
+    </div>
+
+    <ul id="list1">
+        <li>Orange</li>
+        <li class="test">Banana</li>
+        <li>Graves</li>
+        <li class="test">Apple</li>
+        <li>Guava</li>
+    </ul>
+
+    <ul id="list2">
+        <li>Orange</li>
+        <li class="test">Banana</li>
+        <li>Graves</li>
+        <li class="test">Apple</li>
+        <li>Guava</li>
+    </ul>
+
+    <script src="js/jquery.js"></script>
+    <script>
+        $(document).ready(function(){
+            $('#list1').css("color",'red')
+            $('#list2 li').css("border",'1px solid green')
+        });
+    </script>
+</body>
+</html>
